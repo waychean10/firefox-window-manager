@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Window Manager</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      font-size: 13px;
+      margin: 0;
+      padding: 8px;
+      min-width: 220px;
+      max-width: 320px;
+      background: #fff;
+      color: #15141a;
+    }
+    h2 {
+      margin: 0 0 8px 0;
+      font-size: 14px;
+      font-weight: 600;
+      border-bottom: 1px solid #e0e0e6;
+      padding-bottom: 6px;
+    }
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 4px;
+      border-radius: 4px;
+    }
+    li:hover {
+      background: #f0f0f4;
+    }
+    .win-label {
+      flex: 1;
+    }
+    button {
+      font-size: 12px;
+      padding: 2px 8px;
+      cursor: pointer;
+      border: 1px solid #0060df;
+      border-radius: 3px;
+      background: transparent;
+      color: #0060df;
+    }
+    button:hover {
+      background: #0060df;
+      color: #fff;
+    }
+    .empty {
+      color: #6f6f6f;
+      font-style: italic;
+      padding: 6px 4px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Windows</h2>
+  <ul id="window-list"></ul>
+  <script src="popup.js"></script>
+</body>
+</html>
